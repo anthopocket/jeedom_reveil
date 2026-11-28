@@ -1,6 +1,6 @@
 # Plugin Réveils
 
-Version **1.7.0** — voir le [journal des modifications](changelog.md).
+Version **1.7.1** — voir le [journal des modifications](changelog.md).
 
 Le plugin gère les réveils de la maison depuis Jeedom : **ton réveil** sur une **Alexa** (plugin Alexa Premium) et celui de **ton enfant** sur un réveil **Rémi** (plugin remi). Jeedom est la source de vérité : il calcule le prochain réveil, le programme sur l'appareil, puis relit l'appareil pour vérifier.
 
@@ -173,6 +173,7 @@ Un utilisateur non administrateur peut tout régler depuis le widget s'il a les 
 
 ## 8. Présence
 
+- **Activation** : case « Contrôle de présence actif » (décochée par défaut).
 - **Réglages** : une commande info binaire (1 = présent, case « 0 = présent » pour inverser), une heure de contrôle (04:00 par défaut) et une action « si absent ».
 - **Contrôle** : chaque jour à l'heure de contrôle. Si tu es absent et qu'un réveil est prévu dans la journée, l'action est exécutée et le jour est marqué **absent** (pas de réveil). Pour annuler, utilise **Normal** sur ce jour.
 

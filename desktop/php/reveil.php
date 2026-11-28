@@ -104,6 +104,12 @@ require_once dirname(__FILE__) . '/reveil_editor.inc.php';
               </div>
               <legend><i class="fas fa-user-check"></i> {{Présence}}</legend>
               <div class="form-group">
+                <label class="col-sm-4 control-label">{{Contrôle de présence actif}}
+                  <sup><i class="fas fa-question-circle tooltips" title="{{Décoché : aucun contrôle de présence, aucun réveil n'est jamais supprimé pour absence.}}"></i></sup>
+                </label>
+                <div class="col-sm-6"><input type="checkbox" class="eqLogicAttr" data-l1key="configuration" data-l2key="presenceEnable"/></div>
+              </div>
+              <div class="form-group">
                 <label class="col-sm-4 control-label">{{Présence (info binaire)}}</label>
                 <div class="col-sm-6"><div class="input-group">
                   <input class="eqLogicAttr form-control" data-l1key="configuration" data-l2key="presenceCmd"/>

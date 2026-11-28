@@ -26,6 +26,10 @@ function reveil_update() {
             $eqLogic->setIsEnable(1);
             $eqLogic->setConfiguration('visibilityInit', 1);
         }
+        if ($eqLogic->getConfiguration('presenceEnable', '') === '') {
+            // contrôle de présence : actif seulement s'il était déjà réglé
+            $eqLogic->setConfiguration('presenceEnable', $eqLogic->getConfiguration('presenceCmd', '') !== '' ? 1 : 0);
+        }
         if ($eqLogic->getConfiguration('remiOnlyChild', '') === '') {
             $eqLogic->setConfiguration('remiOnlyChild', 1); // le Rémi ne sonne que les jours avec l'enfant
         }

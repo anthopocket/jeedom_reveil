@@ -2,6 +2,11 @@
 
 Format des versions : `majeure.mineure.correctif`. La version installée est affichée dans la configuration du plugin et dans le log au moment de la mise à jour.
 
+## 1.7.1 — 2026-11-28
+
+### Ajouts
+- Case **« Contrôle de présence actif »** sur l'équipement (décochée par défaut). Décochée, aucun réveil n'est jamais supprimé pour absence.
+
 ## 1.7.0 — 2026-11-01
 
 ### Ajouts

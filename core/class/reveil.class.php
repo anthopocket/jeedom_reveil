@@ -1249,6 +1249,9 @@ class reveil extends eqLogic {
      * exécute l'action de suppression configurée et marque le jour "absent".
      */
     public function checkPresence() {
+        if (!$this->getConfiguration('presenceEnable', 0)) {
+            return; // contrôle de présence désactivé
+        }
         $presenceCmd = $this->cmdFromConf('presenceCmd');
         if (!$presenceCmd) {
             return;
